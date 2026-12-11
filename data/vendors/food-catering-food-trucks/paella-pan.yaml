@@ -6,7 +6,6 @@ phone: null
 email: null
 website: paellapan.com.au
 instagram: null
-location: null
 summary: >-
   Fresh paella cooked on site in traditional giant paella pans – live cooking that doubles as entertainment
   for your guests.
@@ -17,7 +16,6 @@ show_in_directory: true
 missing:
 - contact
 - email
-- location
 - phone
 last_verified: null
 internal_notes: null

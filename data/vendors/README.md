@@ -17,7 +17,7 @@ The Sheet is no longer the master: change vendors here (ask Claude), not in the 
 | email | yes | |
 | website | yes | Optional. Domain only, e.g. `florette.com.au` |
 | instagram | yes | Optional. Handle with @, e.g. `@mossindustry` |
-| location | yes | |
+| distance_from_soho | yes | Guest Accommodation only, e.g. `Drysdale (≈ 4–5 km from Soho)` |
 | summary | yes | ~50 words, in Soho's words (not copied from their site) |
 | soho_comments | yes | Couple-facing Soho view |
 | status | no | active · paused · removed |
@@ -27,6 +27,8 @@ The Sheet is no longer the master: change vendors here (ask Claude), not in the 
 | last_verified | no | Date details were last confirmed |
 | internal_notes | **never** | Private — never published |
 | source | no | Where the details came from |
+
+No location is shown for other vendors: every listed vendor services Soho.
 
 A vendor may have a website, an Instagram handle, both or neither; neither counts as missing.
 

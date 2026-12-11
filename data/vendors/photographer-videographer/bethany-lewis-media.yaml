@@ -6,7 +6,6 @@ phone: null
 email: null
 website: bethanylewismedia.com
 instagram: null
-location: null
 summary: >-
   Wedding photography and videography, capturing both the stills and the film of your day with one creative
   team.
@@ -18,7 +17,6 @@ show_in_directory: true
 missing:
 - contact
 - email
-- location
 - phone
 last_verified: null
 internal_notes: null

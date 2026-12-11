@@ -6,7 +6,6 @@ phone: null
 email: contact@lukebiscan.com
 website: lukebiscan.com
 instagram: null
-location: null
 summary: >-
   Acoustic wedding musician. Wedding package of 3 × 45-minute sets, from relaxed cocktail-hour tunes to
   late-night dance songs, with PA system and playlists between sets. Ceremony add-on for aisle, signing
@@ -16,7 +15,6 @@ status: active
 relationship: Not yet worked with
 show_in_directory: true
 missing:
-- location
 - phone
 last_verified: null
 internal_notes: null
