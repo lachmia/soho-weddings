@@ -1,0 +1,21 @@
+company: Oaks R Suites Geelong
+category: guest-accommodation-outside-soho
+order: 57
+contact_name: Reservations
+phone: null
+email: null
+website: oakshotels.com
+location: Geelong CBD (≈ 20–21 km)
+summary: >-
+  Heritage-listed building near Eastern Beach with a mix of rooms and apartments (~128–146), on-site café
+  and parking. Price guide $180–$240/night.
+soho_comments: A solid choice for couples and families.
+status: active
+relationship: Recommended
+show_in_directory: true
+missing:
+- email
+- phone
+last_verified: null
+internal_notes: null
+source: Soho Accommodation Guide

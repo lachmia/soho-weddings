@@ -1,0 +1,94 @@
+categories:
+- order: 1
+  id: day-of-coordinator
+  name: Day-of Coordinator
+  intro: >-
+    A dedicated “go-to” person who takes care of the finer details in the lead-up and on the day, so you
+    and your families can relax.
+- order: 2
+  id: wedding-planner-and-stylist
+  name: Wedding Planner & Stylist
+  intro: >-
+    For couples who would like professional help to plan, design and style their celebration from start
+    to finish.
+- order: 3
+  id: celebrant
+  name: Celebrant
+  intro: >-
+    Your celebrant sets the tone for the whole day. These Bellarine celebrants create ceremonies that
+    feel genuinely yours.
+- order: 4
+  id: photographer-videographer
+  name: Photographer / Videographer
+  intro: >-
+    Soho’s gardens, lake and heritage buildings are a photographer’s dream. These photographers and filmmakers
+    will capture your day beautifully – some offer photo and video together.
+- order: 5
+  id: content-creator
+  name: Content Creator
+  intro: >-
+    Content creators capture the candid, behind-the-scenes moments on the day and deliver social-ready
+    reels – often within hours. They complement, rather than replace, your photographer.
+- order: 6
+  id: florist
+  name: Florist
+  intro: >-
+    From bouquets and buttonholes to ceremony arbours and table styling – local florists who know the
+    Bellarine seasons.
+- order: 7
+  id: hair-and-makeup
+  name: Hair & Makeup
+  intro: >-
+    Local artists who will come to you at Soho, so you can get ready calmly with your bridal party.
+- order: 8
+  id: food-catering-traditional
+  name: 'Food Catering: Traditional'
+  intro: >-
+    Elegant seated dinners, shared platters or a sophisticated standing cocktail reception. See also the
+    Soho Estate Food and Beverage Catering guide.
+- order: 9
+  id: food-catering-food-trucks
+  name: 'Food Catering: Food Trucks'
+  intro: >-
+    Casual, fun and a total crowd-pleaser – food trucks bring a festival vibe and are often a more cost-friendly
+    option.
+- order: 10
+  id: food-catering-desserts
+  name: 'Food Catering: Desserts'
+  intro: >-
+    Everyone enjoys wedding cake – but a gelato cart, dessert table or tiramisu tower is a very “cool”
+    way to delight your guests.
+- order: 11
+  id: beverage-catering-and-supply
+  name: Beverage Catering & Supply
+  intro: >-
+    Full-service bars in the historic Walter’s Bar, mobile caravan bars on the lawn, or BYO drinks with
+    professional service.
+- order: 12
+  id: entertainment
+  name: Entertainment
+  intro: >-
+    Live music, DJs and silent discos to suit every style. Please note Soho’s amplified-music cut-off
+    is 11pm – experienced performers plan their sets around this.
+- order: 13
+  id: marquee-furniture-and-equipment-hire
+  name: Marquee, Furniture & Equipment Hire
+  intro: >-
+    Soho provides an extensive range of furniture and equipment (see our Wedding Furniture & Equipment
+    guide). For anything extra, these local hire companies can help.
+- order: 14
+  id: other-services
+  name: Other Services
+  intro: The thoughtful extras that make the weekend easier and more memorable.
+- order: 15
+  id: guest-accommodation-outside-soho
+  name: Guest Accommodation (outside Soho)
+  intro: >-
+    Recommended 4★+ options close to Soho. Rates are indicative for standard rooms on non-peak dates and
+    may vary; distances are approximate by road.
+- order: 16
+  id: guest-transport
+  name: Guest Transport
+  intro: >-
+    Soho is a private, rural venue and taxis and rideshare can be limited, especially late at night. Organising
+    transport means your guests can relax and get home safely. See also our Guest Transport guide.

@@ -1,0 +1,21 @@
+company: Miss Lillypilly
+category: florist
+order: 17
+contact_name: null
+phone: 03 5216 3018
+email: null
+website: misslillypilly.com.au
+location: Drysdale
+summary: >-
+  Boutique Drysdale florist creating handcrafted, bespoke flower arrangements, with wedding floral services,
+  gifts and homewares, and same-day delivery across Geelong and the Bellarine.
+soho_comments: Just minutes from Soho in Drysdale.
+status: active
+relationship: Recommended
+show_in_directory: true
+missing:
+- contact
+- email
+last_verified: null
+internal_notes: null
+source: Website

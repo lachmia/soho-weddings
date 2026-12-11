@@ -1,0 +1,22 @@
+company: Accommodation @ Curlewis
+category: guest-accommodation-outside-soho
+order: 54
+contact_name: Amy Stewart (Reservations Manager)
+phone: 03 5251 1111
+email: null
+website: accommodationatcurlewis.com.au
+location: 1345 Portarlington Road, Curlewis (≈ 6–7 km)
+summary: >-
+  Stylish eco-suites beside Curlewis Golf Club (~60 suites, sleeping ~120), with on-site dining and strong
+  group capacity. Price guide $195–$245/night.
+soho_comments: >-
+  Our most-recommended option. Curlewis creates a guest discount code for each Soho wedding – ask us for
+  yours.
+status: active
+relationship: Recommended
+show_in_directory: true
+missing:
+- email
+last_verified: null
+internal_notes: Creates a 10% guest discount code per wedding – request from Amy Stewart.
+source: Soho Accommodation Guide

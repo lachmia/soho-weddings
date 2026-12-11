@@ -1,0 +1,21 @@
+company: Quest Geelong Central
+category: guest-accommodation-outside-soho
+order: 56
+contact_name: Reservations
+phone: null
+email: null
+website: questapartments.com.au
+location: Geelong CBD (≈ 20–21 km)
+summary: >-
+  Newer apartment-hotel with studios to 2-bedroom apartments (~90–95), rooftop gym and a small conference
+  room. Price guide $190–$240/night.
+soho_comments: Ideal for multi-night stays.
+status: active
+relationship: Recommended
+show_in_directory: true
+missing:
+- email
+- phone
+last_verified: null
+internal_notes: null
+source: Soho Accommodation Guide

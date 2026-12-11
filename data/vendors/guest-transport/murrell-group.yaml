@@ -1,0 +1,21 @@
+company: Murrell Group
+category: guest-transport
+order: 65
+contact_name: null
+phone: 03 5278 9699
+email: null
+website: murrell.com.au
+location: Geelong
+summary: >-
+  Family-owned business offering chauffeured limousines, a stretch limo and charter buses, with wedding
+  transport packages, airport transfers and winery tours.
+soho_comments: Ideal for a premium arrival for the wedding party.
+status: active
+relationship: Recommended
+show_in_directory: true
+missing:
+- contact
+- email
+last_verified: null
+internal_notes: Quoted one couple >$5k for coach round trips (Aug 2025).
+source: Soho Guest Transport guide

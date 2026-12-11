@@ -1,0 +1,20 @@
+company: Cal Young Music
+category: entertainment
+order: 42
+contact_name: Cal Young
+phone: null
+email: info@calyoungmusic.com
+website: calyoungmusic.com
+location: Torquay (travels Victoria-wide)
+summary: >-
+  Acoustic wedding singer and DJ – live ceremony music, acoustic sets for guests, and tailored DJ sets
+  for the reception, or “the whole shebang”. Optional live sax.
+soho_comments: One booking for live acoustic music and your DJ.
+status: active
+relationship: Not yet worked with
+show_in_directory: true
+missing:
+- phone
+last_verified: null
+internal_notes: null
+source: Website

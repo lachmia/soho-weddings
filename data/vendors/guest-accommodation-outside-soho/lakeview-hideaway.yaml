@@ -1,0 +1,21 @@
+company: Lakeview Hideaway
+category: guest-accommodation-outside-soho
+order: 53
+contact_name: Reservations
+phone: null
+email: null
+website: lakeviewhideaway.com.au
+location: Drysdale (≈ 4–5 km from Soho)
+summary: >-
+  Modern motel-style stay with a heated outdoor pool and spa and self-contained rooms (~8–12 units). Price
+  guide $140–$200/night.
+soho_comments: The closest option to Soho – handy for fast transfers.
+status: active
+relationship: Recommended
+show_in_directory: true
+missing:
+- email
+- phone
+last_verified: null
+internal_notes: null
+source: Soho Accommodation Guide

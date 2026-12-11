@@ -118,8 +118,9 @@ The Word "Soho Estate – Master Template.dotx" and the Canva master template ar
 - Source: `data/vendors/` (see its README for fields).
 - `soho_comments` are **couple-facing** (shown in the wiki and PDF).
 - `internal_notes` are **never** published.
-- The Claude Sheets "Soho Estate – Master Vendor List" is retired as master once migrated;
-  use it only for import/export.
+- The Claude Sheet "Soho Estate – Master Vendor List" was migrated here on 2026-12-11 and is
+  retired as master. Never update it as a source; use it only for import/export.
+- Empty or missing details are left out of published versions (never shown as "TBC").
 
 ---
 

@@ -1,0 +1,20 @@
+company: She’s a Wildflower
+category: florist
+order: 18
+contact_name: null
+phone: null
+email: hello@shesawildflower.com.au
+website: shesawildflower.com.au
+location: Ocean Grove
+summary: >-
+  Wedding floral design, flower workshops and flower subscriptions from a local Bellarine florist.
+soho_comments: A local option for couples who love a natural, seasonal look.
+status: active
+relationship: Recommended
+show_in_directory: true
+missing:
+- contact
+- phone
+last_verified: null
+internal_notes: null
+source: Website

@@ -1,0 +1,23 @@
+company: Stage Door
+category: entertainment
+order: 40
+contact_name: null
+phone: null
+email: null
+website: stagedoorband.com
+location: Geelong
+summary: >-
+  Wedding and events band for Geelong, the Bellarine and the Surf Coast – acoustic duo for ceremony and
+  canapés, 5-piece band, or 8-piece with horns. Covers dance hits, jazz/soul, Aussie rock, pop and more.
+  Book via website.
+soho_comments: Brings real dance-floor energy, with line-ups to suit every part of the day.
+status: active
+relationship: Not yet worked with
+show_in_directory: true
+missing:
+- contact
+- email
+- phone
+last_verified: null
+internal_notes: null
+source: Website

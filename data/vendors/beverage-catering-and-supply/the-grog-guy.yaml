@@ -1,0 +1,21 @@
+company: The Grog Guy
+category: beverage-catering-and-supply
+order: 37
+contact_name: Dion Miles
+phone: 0438 001 400
+email: dion@thegrogguy.com.au
+website: thegrogguy.com.au
+location: null
+summary: >-
+  Alcohol supply for weddings, with 29 years’ experience and 2,000+ products. Dion helps you get quantities
+  right, offers a full buy-back of unused alcohol at the price paid, and delivery and pick-up. Truck coolroom
+  and slushy machine hire available.
+soho_comments: Supplied the drinks for a recent Soho wedding – ideal if you’re providing your own drinks.
+status: active
+relationship: Worked at Soho
+show_in_directory: true
+missing:
+- location
+last_verified: null
+internal_notes: Truck coolroom $300 (Thu–Sun); slushy machine $150.
+source: Email + website

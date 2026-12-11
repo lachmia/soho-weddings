@@ -1,0 +1,24 @@
+company: Coastline Co-Host
+category: day-of-coordinator
+order: 1
+contact_name: Lyn
+phone: null
+email: coastlinecohost@gmail.com
+website: null
+location: Bellarine Peninsula
+summary: >-
+  Local wedding coordinator offering hands-on support to Soho couples. Lyn works behind the scenes – supplier
+  quotes and bookings, deadlines, guest details and the run sheet – then manages the details on the day.
+  Planning and styling stay with you; Lyn is your personal wedding assistant.
+soho_comments: >-
+  Lyn’s service has been shaped specifically for Soho couples. Ideal if you’d like one trusted person
+  looking after the details on the day.
+status: active
+relationship: Recommended
+show_in_directory: true
+missing:
+- contact surname
+- phone
+last_verified: null
+internal_notes: Coordination package/pricing still being finalised (Dec 2026).
+source: Email + website

@@ -1,0 +1,20 @@
+company: Heirloom Theory
+category: wedding-planner-and-stylist
+order: 3
+contact_name: Rosie Cross
+phone: 0400 446 495
+email: rosie@heirloomtheory.com.au
+website: heirloomtheory.com.au
+location: null
+summary: >-
+  Wedding planning and styling, from design and supplier coordination through to detailed event packs,
+  site maps, delivery schedules and styling lists – bringing every element together so the day runs smoothly.
+soho_comments: Rosie planned and styled a recent Soho wedding and knows the property and its layout well.
+status: active
+relationship: Worked at Soho
+show_in_directory: true
+missing:
+- location
+last_verified: null
+internal_notes: null
+source: Email + website

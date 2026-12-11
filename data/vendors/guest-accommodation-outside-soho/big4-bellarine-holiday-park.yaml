@@ -1,0 +1,20 @@
+company: BIG4 Bellarine Holiday Park
+category: guest-accommodation-outside-soho
+order: 55
+contact_name: Reservations
+phone: 03 5251 5744
+email: null
+website: big4bellarine.com.au
+location: Marcus Hill (≈ 12–13 km)
+summary: >-
+  Award-winning, family-focused park with quality cabins and villas (50+) and extensive facilities including
+  an indoor pool and playgrounds. Price guide $180–$240/night.
+soho_comments: Great value for families and groups.
+status: active
+relationship: Recommended
+show_in_directory: true
+missing:
+- email
+last_verified: null
+internal_notes: null
+source: Soho Accommodation Guide

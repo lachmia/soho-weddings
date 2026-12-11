@@ -1,0 +1,21 @@
+company: ABDA Services and Hire
+category: guest-transport
+order: 62
+contact_name: null
+phone: 03 5272 2478
+email: null
+website: abdabus.com.au
+location: Geelong
+summary: >-
+  Bus hire operator with 20+ years’ experience, offering chartered and self-drive buses for wedding guest
+  pick-ups and returns, winery tours and group events.
+soho_comments: Best for moving a large group in one trip.
+status: active
+relationship: Recommended
+show_in_directory: true
+missing:
+- contact
+- email
+last_verified: null
+internal_notes: null
+source: Soho Guest Transport guide

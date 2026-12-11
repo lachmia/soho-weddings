@@ -1,0 +1,21 @@
+company: Makeup by Tania Ferguson
+category: hair-and-makeup
+order: 21
+contact_name: Tania Ferguson
+phone: null
+email: null
+website: makeupbytania.com.au
+location: Geelong / Armstrong Creek
+summary: >-
+  Bridal and event makeup, on location or in studio. Tania travels to your home, hotel or wedding venue
+  throughout Geelong, the Surf Coast and beyond. Enquiries via her website.
+soho_comments: Travels throughout the region – easy for getting ready here at Soho.
+status: active
+relationship: Recommended
+show_in_directory: true
+missing:
+- email
+- phone
+last_verified: null
+internal_notes: null
+source: Email + website

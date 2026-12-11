@@ -1,0 +1,22 @@
+company: Boutique Event Co
+category: beverage-catering-and-supply
+order: 34
+contact_name: Matt & Dani Fontana
+phone: null
+email: null
+website: boutiqueeventco.com.au
+location: Geelong
+summary: >-
+  Family-owned mobile bar and beverage catering, with caravan bar hire. Full-service packages – from standard
+  menus to premium Bellarine wines and cocktails – or BYO service with staff, glassware and ice. Enquiries
+  via website.
+soho_comments: One of our recommended specialist beverage caterers.
+status: active
+relationship: Recommended
+show_in_directory: true
+missing:
+- email
+- phone
+last_verified: null
+internal_notes: null
+source: Website

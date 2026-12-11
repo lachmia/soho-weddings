@@ -55,4 +55,5 @@ documents:
     status: draft              # contact details still being completed
     version: 0.1
     sources:
-      - data/vendors (status: recommended)
+      - data/vendors/categories.yaml
+      - data/vendors (status: active, show_in_directory: true)

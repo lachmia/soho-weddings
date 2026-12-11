@@ -1,0 +1,20 @@
+company: Holiday Inn & Suites Geelong
+category: guest-accommodation-outside-soho
+order: 59
+contact_name: Reservations
+phone: null
+email: reservationsgeelong@ihg.com
+website: holidayinngeelong.com.au
+location: Geelong CBD (≈ 21–22 km)
+summary: >-
+  Full-service hotel with heated indoor pool, gym and bar/restaurant – the largest room inventory in the
+  region (~180). Price guide $200–$250/night.
+soho_comments: Excellent for bigger guest blocks.
+status: active
+relationship: Recommended
+show_in_directory: true
+missing:
+- phone
+last_verified: null
+internal_notes: null
+source: Soho Accommodation Guide

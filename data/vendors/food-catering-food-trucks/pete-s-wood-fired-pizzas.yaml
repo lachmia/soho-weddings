@@ -1,0 +1,20 @@
+company: Pete’s Wood Fired Pizzas
+category: food-catering-food-trucks
+order: 29
+contact_name: Pete
+phone: 0400 422 982
+email: info@peteswoodfiredpizzas.com.au
+website: peteswoodfiredpizzas.com.au
+location: Geelong, Surf Coast & surrounds
+summary: >-
+  Wood-fired pizza catering for weddings, parties and events since 2013, with pizza ovens also available
+  to hire overnight or for weekends.
+soho_comments: A friendly local pizza option for a relaxed reception or late-night snack.
+status: active
+relationship: Recommended
+show_in_directory: true
+missing:
+- contact surname
+last_verified: null
+internal_notes: null
+source: Website

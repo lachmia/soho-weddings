@@ -1,0 +1,23 @@
+company: ginger + mint
+category: photographer-videographer
+order: 9
+contact_name: Verity
+phone: null
+email: null
+website: gingerandmint.com.au
+location: Torquay (Surf Coast & Geelong)
+summary: >-
+  Photography studio with 25+ years’ professional experience, offering weddings, family portraits and
+  commercial work. Bright, natural, unscripted and fun – capturing the joy of the day rather than stiff,
+  posed shots. Instagram: @gingerandmint.
+soho_comments: Bright, joyful and unscripted – perfect for couples who want fun, natural photos.
+status: active
+relationship: Not yet worked with
+show_in_directory: true
+missing:
+- contact surname
+- email
+- phone
+last_verified: null
+internal_notes: null
+source: Website

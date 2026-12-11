@@ -1,0 +1,20 @@
+company: Rydges Geelong
+category: guest-accommodation-outside-soho
+order: 60
+contact_name: Reservations
+phone: 03 5223 6200
+email: null
+website: rydges.com
+location: Geelong CBD (≈ 21–22 km)
+summary: >-
+  Full-service CBD hotel (~138 rooms) with outdoor pool, spa, gym and 24-hour reception, walkable to the
+  waterfront and dining, with on-site parking. Price guide ~$170–$240/night.
+soho_comments: Easy for guest blocks.
+status: active
+relationship: Recommended
+show_in_directory: true
+missing:
+- email
+last_verified: null
+internal_notes: null
+source: Soho Accommodation Guide

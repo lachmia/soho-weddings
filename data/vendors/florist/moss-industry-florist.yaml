@@ -1,0 +1,22 @@
+company: Moss Industry Florist
+category: florist
+order: 19
+contact_name: null
+phone: null
+email: null
+website: mossindustryflorist.com.au
+location: Ocean Grove
+summary: >-
+  Bespoke wedding florals for couples across Geelong, the Surf Coast and the Bellarine, plus flowers,
+  plants and gifts online. Instagram: @mossindustry.
+soho_comments: A well-regarded local florist – contact them directly to discuss your vision.
+status: active
+relationship: Recommended
+show_in_directory: true
+missing:
+- contact
+- email
+- phone
+last_verified: null
+internal_notes: null
+source: Website

@@ -1,0 +1,22 @@
+company: Nick Skinner Photography
+category: photographer-videographer
+order: 7
+contact_name: Nick Skinner
+phone: null
+email: null
+website: nickskinnerphotography.com.au
+location: Mornington Peninsula (travels to Geelong & Bellarine)
+summary: >-
+  Wedding photographer with a candid, relaxed and natural style. Nick works discreetly to capture in-the-moment,
+  intimate shots with moody, unique edits, and also offers couples and adventure sessions. Instagram:
+  @nickskinnerweddings.
+soho_comments: Nick photographed a recent event here at Soho.
+status: active
+relationship: Worked at Soho
+show_in_directory: true
+missing:
+- email
+- phone
+last_verified: null
+internal_notes: null
+source: Website

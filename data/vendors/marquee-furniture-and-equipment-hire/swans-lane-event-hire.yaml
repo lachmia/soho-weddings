@@ -1,0 +1,21 @@
+company: Swans Lane Event Hire
+category: marquee-furniture-and-equipment-hire
+order: 44
+contact_name: null
+phone: 0455 407 814
+email: null
+website: swanslaneeventhire.com.au
+location: Unit 1, 65 Slevin Street, North Geelong
+summary: >-
+  Furniture, equipment and styling hire for weddings – tables, chairs, lounges, bars, dance floors, marquees,
+  heating, glassware, lighting and soft furnishings – with a showroom to view items.
+soho_comments: Has supplied hire items for Soho weddings.
+status: active
+relationship: Worked at Soho
+show_in_directory: true
+missing:
+- contact
+- email
+last_verified: null
+internal_notes: null
+source: Email + website

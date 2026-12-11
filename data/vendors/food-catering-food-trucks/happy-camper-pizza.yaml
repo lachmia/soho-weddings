@@ -1,0 +1,22 @@
+company: Happy Camper Pizza
+category: food-catering-food-trucks
+order: 28
+contact_name: null
+phone: null
+email: null
+website: happycamperpizza.com.au
+location: Braybrook, Melbourne (travels across Victoria)
+summary: >-
+  Wood-fired pizza catering for weddings and events, served from charming 1960s vintage food trucks. Unlimited
+  pizza, antipasto and salad options. Quotes via their website.
+soho_comments: Vintage trucks that look fantastic alongside the Homestead lawn.
+status: active
+relationship: Recommended
+show_in_directory: true
+missing:
+- contact
+- email
+- phone
+last_verified: null
+internal_notes: null
+source: Website

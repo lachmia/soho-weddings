@@ -1,0 +1,23 @@
+company: Shush Party Hire
+category: entertainment
+order: 43
+contact_name: Todd
+phone: null
+email: info@shushpartyhire.com.au
+website: shushpartyhire.com.au
+location: Point Lonsdale
+summary: >-
+  Silent disco headset hire with three colour-coded channels. Free pick-up in Point Lonsdale, with delivery
+  across Geelong, the Bellarine and the Surf Coast.
+soho_comments: >-
+  Local and convenient. The transmitter plugs into any phone or laptop, so it isn’t tied to your DJ’s
+  equipment.
+status: active
+relationship: Recommended
+show_in_directory: true
+missing:
+- contact surname
+- phone
+last_verified: null
+internal_notes: null
+source: Email + website

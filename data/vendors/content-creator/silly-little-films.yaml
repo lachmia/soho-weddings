@@ -1,0 +1,22 @@
+company: Silly Little Films
+category: content-creator
+order: 14
+contact_name: Steph Wood
+phone: null
+email: null
+website: instagram.com/sillylittlefilms_
+location: null
+summary: >-
+  Wedding day content creation – candid, real-time footage of the getting ready, the ceremony, the guests
+  and the dance floor, edited into reels you can share with friends and family.
+soho_comments: Perfect if you’d love fun, shareable content from your day.
+status: active
+relationship: Not yet worked with
+show_in_directory: true
+missing:
+- email
+- location
+- phone
+last_verified: null
+internal_notes: null
+source: Website

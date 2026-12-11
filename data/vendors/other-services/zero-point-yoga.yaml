@@ -1,0 +1,20 @@
+company: Zero Point Yoga
+category: other-services
+order: 50
+contact_name: Bec Duffield
+phone: null
+email: info@zeropointyoga.net
+website: zeropointyoga.net
+location: Ocean Grove
+summary: >-
+  Bridal and bridal-party yoga. A teacher comes to you for a session of up to 75 minutes of yoga, breath
+  work and meditation, with mats and props supplied, matched to the vibe of your group.
+soho_comments: A calm, grounding start to the wedding morning.
+status: active
+relationship: Recommended
+show_in_directory: true
+missing:
+- phone
+last_verified: null
+internal_notes: Quoted $300 per session (Aug 2025).
+source: Email + website

@@ -1,0 +1,23 @@
+company: Paella Pan
+category: food-catering-food-trucks
+order: 27
+contact_name: null
+phone: null
+email: null
+website: paellapan.com.au
+location: null
+summary: >-
+  Fresh paella cooked on site in traditional giant paella pans – live cooking that doubles as entertainment
+  for your guests.
+soho_comments: Fun, interactive and great value – see our Catering Guide for a price guide.
+status: active
+relationship: Recommended
+show_in_directory: true
+missing:
+- contact
+- email
+- location
+- phone
+last_verified: null
+internal_notes: null
+source: Website

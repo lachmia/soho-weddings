@@ -1,0 +1,20 @@
+company: Vanessa Anne Makeup
+category: hair-and-makeup
+order: 20
+contact_name: Vanessa
+phone: null
+email: makeupvanessaanne@gmail.com
+website: instagram.com/vanessaanne_makeup
+location: Drysdale
+summary: >-
+  Bridal and event makeup artist with 15 years’ experience, for brides, bridesmaids and family members.
+soho_comments: >-
+  Highly recommended, experienced at Soho weddings and based just minutes up the road in Drysdale.
+status: active
+relationship: Worked at Soho
+show_in_directory: true
+missing:
+- phone
+last_verified: null
+internal_notes: null
+source: Email + website
