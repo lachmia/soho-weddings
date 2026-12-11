@@ -88,9 +88,11 @@ Couple-wiki pages update automatically on the Hub because they render from `know
 
 ## 5. Document template
 
-**Template source: _Soho Estate – Recommended Vendor Directory 20261209_1_** (Word).
-This is the approved style for all couple and vendor documents. It is the same style family as
-Guest Transport and the Furniture Inventory.
+**Template: the style used for _Soho Estate – Recommended Vendor Directory 20261209_1_.**
+This is the approved style for all couple and vendor documents. It was built from the
+*Wedding Furniture Inventory 20261106* (layout, fonts, beige bands, bordered tables) with the
+Soho logo and masthead from *Guest Transport 20261113*. Reference copies are in
+`templates/reference/`; the logo is `templates/soho-logo.png`.
 The Word "Soho Estate – Master Template.dotx" and the Canva master template are **not** used.
 
 - **Page:** A4 portrait (always confirm layout with Evan before building a new document).
