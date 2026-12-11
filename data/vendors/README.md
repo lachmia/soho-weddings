@@ -15,7 +15,8 @@ The Sheet is no longer the master: change vendors here (ask Claude), not in the 
 | contact_name | yes | |
 | phone | yes | |
 | email | yes | |
-| website | yes | |
+| website | yes | Optional. Domain only, e.g. `florette.com.au` |
+| instagram | yes | Optional. Handle with @, e.g. `@mossindustry` |
 | location | yes | |
 | summary | yes | ~50 words, in Soho's words (not copied from their site) |
 | soho_comments | yes | Couple-facing Soho view |
@@ -26,5 +27,7 @@ The Sheet is no longer the master: change vendors here (ask Claude), not in the 
 | last_verified | no | Date details were last confirmed |
 | internal_notes | **never** | Private — never published |
 | source | no | Where the details came from |
+
+A vendor may have a website, an Instagram handle, both or neither; neither counts as missing.
 
 A vendor is published when `status: active` and `show_in_directory: true`.

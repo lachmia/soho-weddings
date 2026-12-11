@@ -3,6 +3,7 @@
 All changes to the knowledgebase and published documents. Newest first.
 
 ## 2026-12-11
+- Added an optional `instagram` field to every vendor (website also optional). 9 handles moved out of summaries/website fields into it. Documents affected: Recommended Vendor Directory (rebuild pending).
 - Migrated the Master Vendor List (67 vendors, 16 categories) into `data/vendors/`; the Claude Sheet is retired as master. 49 vendors still have missing details (see each file's `missing`). Documents affected: Recommended Vendor Directory, Guest Transport (rebuild pending).
 - Template confirmed: the Recommended Vendor Directory 20261209_1 style is the standard for all documents; Master Template (.dotx) and Canva template not used.
 - Migrated Soho Wedding Hub project spec export into `docs/hub-spec/`; that project is retired.
