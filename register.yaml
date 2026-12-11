@@ -1,0 +1,58 @@
+# Document register — every published document and the knowledge it is built from.
+# When a knowledge page changes, every document listing it here is rebuilt.
+
+documents:
+
+  - id: guide-for-vendors
+    title: A Guide for Vendors at Soho Estate
+    audience: vendors          # sent to vendors by couples
+    format: [docx, pdf]
+    layout: A4 portrait, each vendor section on its own page, page numbers restart per section
+    status: draft              # outline stage
+    version: 0.1
+    sources:
+      - contacts
+      - venue-essentials
+      - how-a-soho-wedding-flows
+      - vendor-access
+      - insurance-compliance
+      - waste-rubbish
+      - noise-curfew
+      - power-facilities
+      - site-safety
+      - decorations-restricted-items
+      - bump-out
+    sections: [day-of-coordinator, celebrant, photo-video-content, florist-stylist,
+               hair-makeup, food-catering, beverage-catering, entertainment,
+               marquee-furniture-hire, guest-transport]
+
+  - id: guest-transport
+    title: Guest Transport
+    audience: couples
+    format: [docx, pdf]
+    layout: A4 portrait, 2 pages
+    status: published
+    version: 1.0
+    sources:
+      - guest-transport
+      - data/vendors (category: Guest Transport)
+
+  - id: furniture-inventory
+    title: Wedding Furniture & Equipment Inventory
+    audience: couples
+    format: [docx, pdf, pdf-scrolling]
+    layout: A4 portrait + single scrolling PDF
+    status: published
+    version: 1.0
+    sources:
+      - furniture-inclusions
+
+  - id: vendor-directory
+    title: Recommended Vendor Directory
+    audience: couples
+    format: [docx, pdf, wiki]
+    layout: A4 portrait, grouped by category
+    status: draft              # contact details still being completed
+    version: 0.1
+    sources:
+      - data/vendors (status: recommended)
