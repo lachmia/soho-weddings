@@ -88,15 +88,26 @@ Couple-wiki pages update automatically on the Hub because they render from `know
 
 ## 5. Document template
 
-Template source: *Soho Estate – Wedding Furniture Inventory* (Word).
+**Template source: _Soho Estate – Recommended Vendor Directory 20261209_1_** (Word).
+This is the approved style for all couple and vendor documents. It is the same style family as
+Guest Transport and the Furniture Inventory.
+The Word "Soho Estate – Master Template.dotx" and the Canva master template are **not** used.
 
 - **Page:** A4 portrait (always confirm layout with Evan before building a new document).
+- **Masthead:** Soho Estate logo top left; document title in spaced capitals, centred, in The Seasons.
 - **Fonts:** The Seasons (titles), Red Hat Display (body), Cormorant Garamond italic
-  (intro/description lines).
-- **Text colour:** dark charcoal `#3D3B38` throughout — no grey text.
+  (category introductions and description lines).
+- **Sections:** beige band (`#EFEBE5`) with the section/category name in spaced capitals, followed
+  by an italic one-line introduction.
+- **Entries:** bordered two-column tables (description left; contact details and Soho comment
+  right) with small spaced-capital labels. Rows never split across pages; section headings repeat
+  on continuation pages.
+- **Footer:** document title and page number, right-aligned.
+- **Text colour:** dark charcoal throughout — no light grey text.
 - **Workflow:** build in Word → publish as PDF. Word is output-only.
 - **Contacts box:** Primary — Evan Jones, Venue Manager; Secondary — Kate Sagar;
   events@sohoestate.com.au (details held in `knowledge/contacts.md`).
+- The template file is kept in `templates/`. Licensed fonts are not committed.
 
 ---
 
