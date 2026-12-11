@@ -9,9 +9,9 @@ instagram: null
 summary: >-
   Wedding floral design, flower workshops and flower subscriptions from a local Bellarine florist.
 soho_comments: A local option for couples who love a natural, seasonal look.
-status: active
+status: removed
 relationship: Recommended
-show_in_directory: true
+show_in_directory: false
 missing:
 - contact
 - phone

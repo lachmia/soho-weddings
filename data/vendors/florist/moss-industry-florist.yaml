@@ -10,9 +10,9 @@ summary: >-
   Bespoke wedding florals for couples across Geelong, the Surf Coast and the Bellarine, plus flowers,
   plants and gifts online.
 soho_comments: A well-regarded local florist – contact them directly to discuss your vision.
-status: active
+status: removed
 relationship: Recommended
-show_in_directory: true
+show_in_directory: false
 missing:
 - contact
 - email

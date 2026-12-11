@@ -3,6 +3,7 @@
 All changes to the knowledgebase and published documents. Newest first.
 
 ## 2026-12-11
+- Removed She’s a Wildflower and Moss Industry Florist from the directory (status: removed; records kept for history). Documents affected: Recommended Vendor Directory (rebuild pending).
 - Removed location from all vendors except Guest Accommodation, which keeps it as `distance_from_soho` (listed vendors are assumed to service Soho). Documents affected: Recommended Vendor Directory (rebuild pending).
 - Added an optional `instagram` field to every vendor (website also optional). 9 handles moved out of summaries/website fields into it. Documents affected: Recommended Vendor Directory (rebuild pending).
 - Migrated the Master Vendor List (67 vendors, 16 categories) into `data/vendors/`; the Claude Sheet is retired as master. 49 vendors still have missing details (see each file's `missing`). Documents affected: Recommended Vendor Directory, Guest Transport (rebuild pending).
