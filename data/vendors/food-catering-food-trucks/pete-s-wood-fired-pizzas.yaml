@@ -13,8 +13,6 @@ soho_comments: A friendly local pizza option for a relaxed reception or late-nig
 status: active
 relationship: Recommended
 show_in_directory: true
-missing:
-- contact surname
 last_verified: null
 internal_notes: null
 source: Website

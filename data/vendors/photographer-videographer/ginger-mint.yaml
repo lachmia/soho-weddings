@@ -1,9 +1,9 @@
 company: ginger + mint
 category: photographer-videographer
 order: 9
-contact_name: Verity
+contact_name: Verity Stubbs
 phone: null
-email: null
+email: hello@gingerandmint.com.au
 website: gingerandmint.com.au
 instagram: '@gingerandmint'
 summary: >-
@@ -14,10 +14,6 @@ soho_comments: Bright, joyful and unscripted – perfect for couples who want fu
 status: active
 relationship: Not yet worked with
 show_in_directory: true
-missing:
-- contact surname
-- email
-- phone
-last_verified: null
+last_verified: '2026-12-11'
 internal_notes: null
 source: Website

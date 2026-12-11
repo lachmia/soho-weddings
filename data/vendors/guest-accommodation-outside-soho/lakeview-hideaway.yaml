@@ -2,7 +2,7 @@ company: Lakeview Hideaway
 category: guest-accommodation-outside-soho
 order: 53
 contact_name: Reservations
-phone: null
+phone: 0472 581 777
 email: null
 website: lakeviewhideaway.com.au
 instagram: null
@@ -14,9 +14,6 @@ soho_comments: The closest option to Soho – handy for fast transfers.
 status: active
 relationship: Recommended
 show_in_directory: true
-missing:
-- email
-- phone
-last_verified: null
+last_verified: '2026-12-11'
 internal_notes: null
 source: Soho Accommodation Guide

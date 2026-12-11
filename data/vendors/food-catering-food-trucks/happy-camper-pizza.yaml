@@ -1,9 +1,9 @@
 company: Happy Camper Pizza
 category: food-catering-food-trucks
 order: 28
-contact_name: null
-phone: null
-email: null
+contact_name: Sonia and Remi
+phone: 0488 877 227
+email: info@happycamperpizza.com.au
 website: happycamperpizza.com.au
 instagram: null
 summary: >-
@@ -13,10 +13,6 @@ soho_comments: Vintage trucks that look fantastic alongside the Homestead lawn.
 status: active
 relationship: Recommended
 show_in_directory: true
-missing:
-- contact
-- email
-- phone
-last_verified: null
+last_verified: '2026-12-11'
 internal_notes: null
 source: Website

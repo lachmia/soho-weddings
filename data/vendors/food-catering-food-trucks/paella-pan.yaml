@@ -1,9 +1,9 @@
 company: Paella Pan
 category: food-catering-food-trucks
 order: 27
-contact_name: null
-phone: null
-email: null
+contact_name: Emma and Jacob
+phone: 0417 075 261
+email: hello@paellapancatering.com
 website: paellapan.com.au
 instagram: null
 summary: >-
@@ -13,10 +13,6 @@ soho_comments: Fun, interactive and great value – see our Catering Guide for a
 status: active
 relationship: Recommended
 show_in_directory: true
-missing:
-- contact
-- email
-- phone
-last_verified: null
+last_verified: '2026-12-11'
 internal_notes: null
 source: Website

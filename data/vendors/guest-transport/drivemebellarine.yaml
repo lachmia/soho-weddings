@@ -15,7 +15,6 @@ soho_comments: >-
 status: active
 relationship: Recommended
 show_in_directory: true
-missing: []
 last_verified: null
 internal_notes: null
 source: Soho Guest Transport guide

@@ -13,9 +13,6 @@ soho_comments: Nick photographed a recent event here at Soho.
 status: active
 relationship: Worked at Soho
 show_in_directory: true
-missing:
-- email
-- phone
 last_verified: null
 internal_notes: null
 source: Website

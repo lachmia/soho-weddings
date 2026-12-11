@@ -3,7 +3,7 @@ category: florist
 order: 17
 contact_name: null
 phone: 03 5216 3018
-email: null
+email: vicki@misslillypilly.com.au
 website: misslillypilly.com.au
 instagram: null
 summary: >-
@@ -13,9 +13,6 @@ soho_comments: Just minutes from Soho in Drysdale.
 status: active
 relationship: Recommended
 show_in_directory: true
-missing:
-- contact
-- email
-last_verified: null
+last_verified: '2026-12-11'
 internal_notes: null
 source: Website

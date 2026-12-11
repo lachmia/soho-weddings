@@ -1,7 +1,7 @@
 company: Bigger Than Texas BBQ
 category: food-catering-food-trucks
 order: 26
-contact_name: null
+contact_name: Paul Stafford
 phone: 0408 957 689
 email: info@biggerthantexasbbq.com.au
 website: biggerthantexasbbq.com.au
@@ -13,8 +13,6 @@ soho_comments: Our BBQ recommendation – a hearty crowd-pleaser for a relaxed r
 status: active
 relationship: Recommended
 show_in_directory: true
-missing:
-- contact
-last_verified: null
+last_verified: '2026-12-11'
 internal_notes: null
 source: Website

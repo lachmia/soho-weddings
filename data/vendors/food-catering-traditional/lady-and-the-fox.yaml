@@ -1,7 +1,7 @@
 company: Lady and the Fox
 category: food-catering-traditional
 order: 22
-contact_name: null
+contact_name: Sarah-Jane
 phone: 03 5241 1629
 email: events@ladyandthefox.com.au
 website: ladyandthefox.com.au
@@ -14,8 +14,6 @@ soho_comments: Our “Boutique” catering recommendation – sophisticated and 
 status: active
 relationship: Recommended
 show_in_directory: true
-missing:
-- contact
-last_verified: null
+last_verified: '2026-12-11'
 internal_notes: null
 source: Website

@@ -2,7 +2,7 @@ company: Bianco Latte
 category: food-catering-desserts
 order: 31
 contact_name: Fiona Carnibella
-phone: null
+phone: 9069 3185
 email: info@biancolatte.com.au
 website: biancolatte.com.au
 instagram: null
@@ -16,9 +16,7 @@ soho_comments: >-
 status: active
 relationship: Recommended
 show_in_directory: true
-missing:
-- phone
-last_verified: null
+last_verified: '2026-12-11'
 internal_notes: >-
   ''Dream Team' package offered Jul 2025 – confirm still current. Guide: 120 guests 1 hr $1,300–1,500.
 source: Email + website

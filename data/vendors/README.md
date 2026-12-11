@@ -23,12 +23,13 @@ The Sheet is no longer the master: change vendors here (ask Claude), not in the 
 | status | no | active · paused · removed |
 | relationship | no | Recommended · Worked at Soho · Not yet worked with |
 | show_in_directory | no | false hides the vendor from the wiki and PDF |
-| missing | no | Details still to find; empty fields are left out of published versions |
 | last_verified | no | Date details were last confirmed |
 | internal_notes | **never** | Private — never published |
 | source | no | Where the details came from |
 
 No location is shown for other vendors: every listed vendor services Soho.
+
+Any detail we don't have is left blank — never "TBC" or "TBA".
 
 A vendor may have a website, an Instagram handle, both or neither; neither counts as missing.
 

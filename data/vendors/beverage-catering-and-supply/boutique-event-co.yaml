@@ -2,8 +2,8 @@ company: Boutique Event Co
 category: beverage-catering-and-supply
 order: 34
 contact_name: Matt & Dani Fontana
-phone: null
-email: null
+phone: 0429 040329
+email: hello@boutiqueeventco.com.au
 website: boutiqueeventco.com.au
 instagram: null
 summary: >-
@@ -14,9 +14,6 @@ soho_comments: One of our recommended specialist beverage caterers.
 status: active
 relationship: Recommended
 show_in_directory: true
-missing:
-- email
-- phone
-last_verified: null
+last_verified: '2026-12-11'
 internal_notes: null
 source: Website

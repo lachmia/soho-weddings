@@ -1,7 +1,7 @@
 company: Havana Caravan Bar
 category: beverage-catering-and-supply
 order: 36
-contact_name: null
+contact_name: Emma and Jacob
 phone: 0423 242 272
 email: havanacaravanbar@outlook.com
 website: havanacaravanbar.com.au
@@ -13,8 +13,6 @@ soho_comments: A stunning caravan bar for cocktails on the lawn.
 status: active
 relationship: Not yet worked with
 show_in_directory: true
-missing:
-- contact
-last_verified: null
+last_verified: '2026-12-11'
 internal_notes: null
 source: Website

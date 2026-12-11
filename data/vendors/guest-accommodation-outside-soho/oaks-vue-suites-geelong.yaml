@@ -2,8 +2,8 @@ company: Oaks Vue Suites Geelong
 category: guest-accommodation-outside-soho
 order: 58
 contact_name: Reservations
-phone: null
-email: null
+phone: (03) 5246 1588
+email: GeelongVueSuites@theoaksgroup.com.au
 website: oakshotels.com
 instagram: null
 distance_from_soho: Eastern Beach / Waterfront (≈ 21–22 km)
@@ -14,9 +14,6 @@ soho_comments: Great for longer weekends.
 status: active
 relationship: Recommended
 show_in_directory: true
-missing:
-- email
-- phone
-last_verified: null
+last_verified: '2026-12-11'
 internal_notes: null
 source: Soho Accommodation Guide

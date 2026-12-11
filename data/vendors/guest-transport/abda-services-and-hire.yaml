@@ -3,7 +3,7 @@ category: guest-transport
 order: 62
 contact_name: null
 phone: 03 5272 2478
-email: null
+email: info@abdabus.com.au
 website: abdabus.com.au
 instagram: null
 summary: >-
@@ -13,9 +13,6 @@ soho_comments: Best for moving a large group in one trip.
 status: active
 relationship: Recommended
 show_in_directory: true
-missing:
-- contact
-- email
-last_verified: null
+last_verified: '2026-12-11'
 internal_notes: null
 source: Soho Guest Transport guide

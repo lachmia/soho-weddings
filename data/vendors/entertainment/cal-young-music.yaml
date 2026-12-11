@@ -2,7 +2,7 @@ company: Cal Young Music
 category: entertainment
 order: 42
 contact_name: Cal Young
-phone: null
+phone: 0439 381 987
 email: info@calyoungmusic.com
 website: calyoungmusic.com
 instagram: null
@@ -13,8 +13,6 @@ soho_comments: One booking for live acoustic music and your DJ.
 status: active
 relationship: Not yet worked with
 show_in_directory: true
-missing:
-- phone
-last_verified: null
+last_verified: '2026-12-11'
 internal_notes: null
 source: Website

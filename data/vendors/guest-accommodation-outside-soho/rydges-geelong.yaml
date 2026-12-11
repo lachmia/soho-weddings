@@ -3,7 +3,7 @@ category: guest-accommodation-outside-soho
 order: 60
 contact_name: Reservations
 phone: 03 5223 6200
-email: null
+email: reservations_rydgesgeelong@evt.com
 website: rydges.com
 instagram: null
 distance_from_soho: Geelong CBD (≈ 21–22 km)
@@ -14,8 +14,6 @@ soho_comments: Easy for guest blocks.
 status: active
 relationship: Recommended
 show_in_directory: true
-missing:
-- email
-last_verified: null
+last_verified: '2026-12-11'
 internal_notes: null
 source: Soho Accommodation Guide

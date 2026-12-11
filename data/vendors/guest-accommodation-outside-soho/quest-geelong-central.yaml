@@ -14,9 +14,6 @@ soho_comments: Ideal for multi-night stays.
 status: active
 relationship: Recommended
 show_in_directory: true
-missing:
-- email
-- phone
 last_verified: null
 internal_notes: null
 source: Soho Accommodation Guide

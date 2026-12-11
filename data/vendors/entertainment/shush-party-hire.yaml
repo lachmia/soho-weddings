@@ -15,9 +15,6 @@ soho_comments: >-
 status: active
 relationship: Recommended
 show_in_directory: true
-missing:
-- contact surname
-- phone
 last_verified: null
 internal_notes: null
 source: Email + website

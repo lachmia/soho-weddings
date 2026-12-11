@@ -120,7 +120,7 @@ The Word "Soho Estate – Master Template.dotx" and the Canva master template ar
 - `internal_notes` are **never** published.
 - The Claude Sheet "Soho Estate – Master Vendor List" was migrated here on 2026-12-11 and is
   retired as master. Never update it as a source; use it only for import/export.
-- Empty or missing details are left out of published versions (never shown as "TBC").
+- Details we don't have are left blank in the data and left out of published versions. Never use "TBC" or "TBA".
 
 ---
 

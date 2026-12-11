@@ -3,7 +3,7 @@ category: guest-transport
 order: 64
 contact_name: null
 phone: 0477 007 502
-email: null
+email: cheers@winewheels.com.au
 website: winewheels.com.au
 instagram: null
 summary: >-
@@ -13,9 +13,6 @@ soho_comments: A flexible local option for mid-size groups.
 status: active
 relationship: Recommended
 show_in_directory: true
-missing:
-- contact
-- email
-last_verified: null
+last_verified: '2026-12-11'
 internal_notes: null
 source: Soho Guest Transport guide

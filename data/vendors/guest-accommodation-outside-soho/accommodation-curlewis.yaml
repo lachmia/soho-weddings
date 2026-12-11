@@ -3,7 +3,7 @@ category: guest-accommodation-outside-soho
 order: 54
 contact_name: Amy Stewart (Reservations Manager)
 phone: 03 5251 1111
-email: null
+email: reservations@curlewisgolf.com.au
 website: accommodationatcurlewis.com.au
 instagram: null
 distance_from_soho: 1345 Portarlington Road, Curlewis (≈ 6–7 km)
@@ -16,8 +16,6 @@ soho_comments: >-
 status: active
 relationship: Recommended
 show_in_directory: true
-missing:
-- email
-last_verified: null
+last_verified: '2026-12-11'
 internal_notes: Creates a 10% guest discount code per wedding – request from Amy Stewart.
 source: Soho Accommodation Guide

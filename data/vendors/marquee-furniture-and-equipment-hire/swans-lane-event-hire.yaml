@@ -3,7 +3,7 @@ category: marquee-furniture-and-equipment-hire
 order: 44
 contact_name: null
 phone: 0455 407 814
-email: null
+email: info@swanslane.com.au
 website: swanslaneeventhire.com.au
 instagram: null
 summary: >-
@@ -13,9 +13,6 @@ soho_comments: Has supplied hire items for Soho weddings.
 status: active
 relationship: Worked at Soho
 show_in_directory: true
-missing:
-- contact
-- email
-last_verified: null
+last_verified: '2026-12-11'
 internal_notes: null
 source: Email + website
