@@ -2,6 +2,9 @@
 
 All changes to the knowledgebase and published documents. Newest first.
 
+## 2026-12-12
+- Rebuilt the Recommended Vendor Directory v1.0 (14 pages, 16 categories, 65 vendors) from `data/vendors/` with the new build script `scripts/build-vendor-directory.js`. Adds Instagram; drops locations (distance kept for accommodation); blank details left out. Replaced "≈" and "★" with words so the brand fonts render them.
+
 ## 2026-12-11
 - Added the contact details Evan completed for 44 vendors (contact names, phones, emails, websites, Instagram). Unknown details are now left blank; the `missing` field and all "TBC" values are removed. Documents affected: Recommended Vendor Directory, Guest Transport (rebuild pending).
 - Removed She’s a Wildflower and Moss Industry Florist from the directory (status: removed; records kept for history). Documents affected: Recommended Vendor Directory (rebuild pending).

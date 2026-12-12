@@ -17,7 +17,7 @@ The Sheet is no longer the master: change vendors here (ask Claude), not in the 
 | email | yes | |
 | website | yes | Optional. Domain only, e.g. `florette.com.au` |
 | instagram | yes | Optional. Handle with @, e.g. `@mossindustry` |
-| distance_from_soho | yes | Guest Accommodation only, e.g. `Drysdale (≈ 4–5 km from Soho)` |
+| distance_from_soho | yes | Guest Accommodation only, e.g. `Drysdale (about 4–5 km from Soho)` |
 | summary | yes | ~50 words, in Soho's words (not copied from their site) |
 | soho_comments | yes | Couple-facing Soho view |
 | status | no | active · paused · removed |

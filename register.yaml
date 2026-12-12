@@ -52,8 +52,10 @@ documents:
     audience: couples
     format: [docx, pdf, wiki]
     layout: A4 portrait, grouped by category
-    status: draft              # contact details still being completed
-    version: 0.1
+    status: review             # awaiting Evan's approval
+    version: 1.0
+    build: scripts/build-vendor-directory.js
+    latest: output/Soho Estate - Recommended Vendor Directory 20261212.pdf
     sources:
       - data/vendors/categories.yaml
       - data/vendors (status: active, show_in_directory: true)
